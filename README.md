@@ -8,7 +8,7 @@ eliminados = []
 
 continuar = True
 while continuar:
-    print("\n--- SISTEMA BASICO DE INVENTARIO ---")
+    print("\n--- SISTEMA BASICO DE INVENTARIO... ---")
     print("1. Ver inventario")
     print("2. Agregar producto nuevo")
     print("3. Buscar y modificar producto")
