@@ -1,8 +1,8 @@
 # Onigiri
 
-productos = ["ARROZ", "HARINA", "ACEITE", "AZUCAR"]
-precios = [1.50, 1.20, 2.80, 1.40]
-cantidades = [20, 15, 10, 25]
+productos = ["ARROZ", "HARINA", "ACEITE", "AZUCAR","HARINA DE TRIGO"]
+precios = [1.50, 1.20, 2.80, 1.40, 2.00]
+cantidades = [20, 15, 10, 25, 30]
 
 eliminados = []
 
